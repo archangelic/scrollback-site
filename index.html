@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6841748064">
   <title>Scrollback · IRC client for iPhone and iPad</title>
-  <meta name="description" content="Scrollback is an IRC client for iPhone and iPad built on modern IRCv3: history that's waiting for you, replies, reactions, bouncers, and fonts made for reading. No accounts, no analytics.">
+  <meta name="description" content="Scrollback is an IRC client for iPhone and iPad with fonts designed for dyslexia and low vision, search across every conversation, and IRCv3 and bouncer support. Free for 14 days, then buy it once and share it with your family.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#121725">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Scrollback · IRC that feels brand new">
-  <meta property="og:description" content="An IRC client for iPhone and iPad, built on modern IRCv3.">
+  <meta property="og:title" content="Scrollback · IRC made for easier reading">
+  <meta property="og:description" content="An IRC client for iPhone and iPad. Free for 14 days, then buy it once and share it with your family.">
   <meta property="og:url" content="https://scrollback.archangelic.space/">
-  <meta property="og:image" content="https://scrollback.archangelic.space/images/og.png">
+  <meta property="og:image" content="https://scrollback.archangelic.space/images/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -25,6 +26,7 @@
       <nav aria-label="Site">
         <ul>
           <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="support.html">Support</a></li>
           <li><a href="accessibility.html">Accessibility</a></li>
@@ -38,18 +40,23 @@
     <div class="hero">
       <div class="wrap">
         <img class="icon" src="images/icon.svg" alt="" width="96" height="96">
-        <h1>IRC that feels <em>brand&nbsp;new</em></h1>
-        <p class="lead">Scrollback is an IRC client for iPhone and iPad, built on modern IRCv3. The history you
-          missed is waiting when you open it, and replies, reactions and typing work wherever your server
-          supports them.</p>
+        <h1>IRC made for <em>easier&nbsp;reading</em></h1>
+        <p class="lead">Scrollback is an IRC client for iPhone and iPad, with fonts designed for dyslexia and low
+          vision, the history you missed waiting when you open it, and search across every conversation. Try it
+          free for 14 days, then buy it once and share it with your family.</p>
         <div class="actions">
-          <span class="soon">Coming soon to the App Store</span>
+          <a class="store" href="https://apps.apple.com/app/id6841748064">
+            <picture>
+              <source srcset="images/app-store-white.svg" media="(prefers-color-scheme: dark)">
+              <img src="images/app-store-black.svg" alt="Download on the App Store" width="180" height="60">
+            </picture>
+          </a>
           <a class="button secondary" href="#features">See what's inside</a>
         </div>
         <div class="fan">
           <figure class="left">
             <img class="phone" src="images/phone-networks.jpg" width="644" height="1400"
-                 alt="The network list: Lantern, Harbor and Meadow, each with its channels and unread counts.">
+                 alt="The network list: Lantern, Birchwood and Meadow, each with its channels and unread counts.">
           </figure>
           <figure class="center">
             <img class="phone" src="images/phone-lounge.jpg" width="644" height="1400"
@@ -67,7 +74,7 @@
       <div class="wrap">
         <div class="center-text">
           <span class="eyebrow">Features</span>
-          <h2 class="section-title">Everything modern IRC can do, <em>in your pocket</em></h2>
+          <h2 class="section-title">Everything IRCv3 can do, <em>in your pocket</em></h2>
           <p class="section-lead">Scrollback speaks the IRCv3 extensions that servers like Ergo, soju and
             InspIRCd offer, and works with any IRC network.</p>
         </div>
@@ -134,6 +141,27 @@
       <div class="wrap">
         <div class="feature">
           <div class="copy">
+            <span class="eyebrow">Reading</span>
+            <h2 class="section-title">Fonts made for <em>easier reading</em></h2>
+            <p class="section-lead">Pick a font designed for dyslexia or low vision, set the size and spacing,
+              and watch a live preview of the conversation as you choose.</p>
+            <ul>
+              <li><strong>Atkinson Hyperlegible, Lexend and OpenDyslexic</strong>, plus monospaced fonts for
+                code.</li>
+              <li><strong>Color Blind Mode</strong> colors nicknames with five colors that stay distinct with any kind of
+                color blindness.</li>
+              <li><strong>Text that follows your system size</strong>, or stays where you set it.</li>
+              <li><strong>VoiceOver reads out mentions</strong> as they arrive in the open conversation.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <img class="phone" src="images/phone-fonts.jpg" width="644" height="1400" loading="lazy"
+                 alt="The font picker with Atkinson Hyperlegible chosen, under a preview of the conversation.">
+          </figure>
+        </div>
+
+        <div class="feature flip">
+          <div class="copy">
             <span class="eyebrow">Networks</span>
             <h2 class="section-title">Every network, <em>one list</em></h2>
             <p class="section-lead">Add a server, a bouncer, or a whole soju account, and every conversation
@@ -153,7 +181,7 @@
           </figure>
         </div>
 
-        <div class="feature flip">
+        <div class="feature">
           <div class="copy">
             <span class="eyebrow">Search</span>
             <h2 class="section-title">Find <em>anything</em> anyone said</h2>
@@ -168,25 +196,6 @@
           <figure class="shot">
             <img class="phone" src="images/phone-search.jpg" width="644" height="1400" loading="lazy"
                  alt="Search results for the word reconnect, from three channels on two networks.">
-          </figure>
-        </div>
-
-        <div class="feature">
-          <div class="copy">
-            <span class="eyebrow">Reading</span>
-            <h2 class="section-title">Made for <em>reading</em></h2>
-            <p class="section-lead">Pick a font designed for dyslexia or low vision, set the size and spacing,
-              and watch a live preview of the conversation as you choose.</p>
-            <ul>
-              <li><strong>Atkinson Hyperlegible, Lexend and OpenDyslexic</strong>, plus monospaced fonts for
-                code.</li>
-              <li><strong>Text that follows your system size</strong>, or stays where you set it.</li>
-              <li><strong>VoiceOver reads out mentions</strong> as they arrive in the open conversation.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <img class="phone" src="images/phone-fonts.jpg" width="644" height="1400" loading="lazy"
-                 alt="The font picker with Atkinson Hyperlegible chosen, under a preview of the conversation.">
           </figure>
         </div>
       </div>
@@ -264,13 +273,44 @@
       </div>
     </section>
 
-    <section class="closing">
+    <section id="pricing">
+      <div class="wrap">
+        <span class="eyebrow">Pricing</span>
+        <h2 class="section-title">Buy it once. <em>Share it with your family.</em></h2>
+        <p class="section-lead">No subscription, and nothing to sign up for.</p>
+        <div class="points">
+          <div>
+            <h3>Free for 14 days</h3>
+            <p>Every feature, from the moment you start the trial.</p>
+          </div>
+          <div>
+            <h3>One purchase</h3>
+            <p>A single in-app purchase unlocks Scrollback for good, on your iPhone, iPad and Mac.</p>
+          </div>
+          <div>
+            <h3>Family Sharing</h3>
+            <p>The unlock is shared with everyone in your Family Sharing group.</p>
+          </div>
+          <div>
+            <h3>Never locked out</h3>
+            <p>Without the unlock you can still connect, receive messages and read your history.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing alt">
       <div class="wrap narrow">
         <img class="icon" src="images/icon.svg" alt="" width="72" height="72">
         <h2 class="section-title">See you on <em>IRC</em></h2>
         <p class="section-lead">Questions, ideas or a server Scrollback doesn't get along with? Email
           <a href="mailto:scrollback@archangelic.space">scrollback@archangelic.space</a>.</p>
-        <span class="soon">Coming soon to the App Store</span>
+        <a class="store" href="https://apps.apple.com/app/id6841748064">
+          <picture>
+            <source srcset="images/app-store-white.svg" media="(prefers-color-scheme: dark)">
+            <img src="images/app-store-black.svg" alt="Download on the App Store" width="180" height="60">
+          </picture>
+        </a>
       </div>
     </section>
   </main>
